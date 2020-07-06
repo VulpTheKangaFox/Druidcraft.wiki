@@ -1,1 +1,1 @@
-Welcome to the Druidcraft wiki! As an in-game guide is not provided yet, this wiki is being used as the current source of information regarding the mod.
+The Druidcraft wiki is not available online! It should be present in guide-form in one of the soon upcoming Druidcraft updates!
